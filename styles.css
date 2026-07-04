@@ -1,0 +1,13 @@
+.aiSuggestionGhost {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    color: rgba(120, 120, 120, 0.75);
+    background: transparent;
+    white-space: pre;
+    pointer-events: none;
+    z-index: 2147483647;
+    user-select: none;
+}
